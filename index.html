@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+8<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -61,6 +61,80 @@
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-12px); }
 }
+  
+/* SABUU'S LOVE LETTER BUTTON */
+#letter-toggle {
+  display: none;
+}
+
+.letter-button {
+  position: fixed;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 200;
+  padding: 14px 25px;
+  border: 1px solid #d9b978;
+  border-radius: 30px;
+  background: #17110b;
+  color: #f5dfb0;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.letter-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: rgba(0,0,0,0.85);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.4s;
+}
+
+.letter {
+  position: fixed;
+  z-index: 301;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -45%);
+  width: 85%;
+  max-width: 430px;
+  max-height: 75vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 28px 23px;
+  background: #f5e8c9;
+  color: #49351f;
+  border-radius: 8px;
+  font-family: Georgia, serif;
+  line-height: 1.8;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.4s;
+}
+
+#letter-toggle:checked ~ .letter-backdrop,
+#letter-toggle:checked ~ .letter {
+  opacity: 1;
+  visibility: visible;
+}
+
+.letter h2 {
+  text-align: center;
+  font-weight: normal;
+}
+
+.letter-close {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  cursor: pointer;
+  color: #80552e;
+}
+
 </style>
 </head>
 <body>
