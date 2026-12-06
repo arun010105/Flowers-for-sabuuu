@@ -7,9 +7,91 @@
 <style>
   html,body{margin:0;height:100%;background:#000;overflow:hidden}
   canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
+
+/* SABUU INTRO SCREEN */
+
+#intro-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: radial-gradient(circle, #292016, #080808 75%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+  box-sizing: border-box;
+  color: #f5dfb0;
+}
+
+#intro-screen .intro-flower {
+  font-size: 65px;
+  margin-bottom: 25px;
+  animation: flowerFloat 3s ease-in-out infinite;
+}
+
+#intro-screen h1 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 30px;
+  line-height: 1.4;
+}
+
+#intro-screen p {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 320px;
+}
+
+#intro-screen button {
+  margin-top: 30px;
+  padding: 13px 28px;
+  border: 1px solid #d9b978;
+  border-radius: 30px;
+  background: transparent;
+  color: #f5dfb0;
+  font-family: Georgia, serif;
+  font-size: 15px;
+}
+
+@keyframes flowerFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
 </style>
 </head>
 <body>
+  
+<div id="intro-screen">
+
+  <div class="intro-flower">🌻</div>
+
+  <h1>Sunflowers for you,<br>Sabuu ♡</h1>
+
+  <p>
+    Because if I could, I'd fill your world
+    with a little more sunshine,
+    every single day.
+  </p>
+
+  <p>
+    A little sunshine, a few sunflowers,
+    and a whole lot of love for you.
+  </p>
+
+  <button onclick="document.getElementById('intro-screen').style.display='none'">
+    Tap to bloom ♡
+  </button>
+
+  <p style="font-size:12px;margin-top:25px">
+    Made with love, just for you ❤️
+  </p>
+
+</div>
+
 <canvas id="gl"></canvas>
 <script>
 
@@ -414,5 +496,106 @@ function frameLoop(now) {
 }
 requestAnimationFrame(frameLoop);
 </script>
+  
+<!-- SABUU'S LOVE LETTER -->
+
+<input type="checkbox" id="letter-toggle">
+
+<label for="letter-toggle" class="letter-button">
+  A little letter for you, Sabuu ♡
+</label>
+
+<label for="letter-toggle" class="letter-backdrop"></label>
+
+<div class="letter">
+
+  <h2>To My Dearest Sabuu ♡</h2>
+
+  <p>
+    If I could wish one thing for you today,
+    it would be that you could see yourself
+    through my eyes, even just for a moment.
+  </p>
+
+  <p>
+    You would see someone incredibly precious.
+    Someone whose little existence makes
+    ordinary days feel special.
+  </p>
+
+  <p>
+    I know not every day is going to be beautiful.
+    Sometimes the world feels a little too much,
+    and sometimes we don't even know how to
+    put our feelings into words.
+  </p>
+
+  <p>
+    But sweetheart, you don't have to be
+    sunshine every single day.
+  </p>
+
+  <p>
+    You deserve softness on your difficult days too.
+    You deserve patience, understanding, warmth,
+    and all the little things that remind you
+    that life can still be beautiful.
+  </p>
+
+  <p>
+    I wish I could be there right now,
+    sitting beside you, listening to your
+    random talks, or simply staying quiet
+    with you until everything feels better.
+  </p>
+
+  <p>
+    Until that day comes, let these little
+    flowers remind you of something:
+  </p>
+
+  <p>
+    Even when the sky is cloudy, flowers
+    don't lose their beauty. And neither do you.
+  </p>
+
+  <p>
+    I hope life gives you countless reasons
+    to smile, dreams that come true,
+    peaceful mornings and beautiful sunsets.
+  </p>
+
+  <p>
+    Please take care of that beautiful
+    heart of yours, okay?
+  </p>
+
+  <p>
+    I love all your versions. The talkative one,
+    the sleepy one, the silly one, the quiet one,
+    and even the days when you don't feel
+    like yourself.
+  </p>
+
+  <h2>You're my favourite little part
+  of this enormous world. ♡</h2>
+
+  <p style="text-align:center">
+    Dherai dherai maya garchhu timilai.
+  </p>
+
+  <h2>Always yours ❤️</h2>
+
+  <p style="text-align:center;font-size:12px">
+    P.S. One day, I won't have to send
+    you flowers through a screen. 🌻
+  </p>
+
+  <label for="letter-toggle" class="letter-close">
+    Close this letter ♡
+  </label>
+
+</div>
+
 </body>
 </html>
