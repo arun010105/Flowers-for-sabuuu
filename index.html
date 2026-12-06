@@ -1,4 +1,4 @@
-8<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -672,4 +672,46 @@ requestAnimationFrame(frameLoop);
 </div>
 
 </body>
+  
+<div id="music-player">
+  <iframe
+    id="darkhaast-player"
+    width="220"
+    height="120"
+    src=""
+    title="Darkhaast - Arijit Singh"
+    allow="autoplay; encrypted-media"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<style>
+#music-player {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  z-index: 500;
+  border: 2px solid #d9b978;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #17110b;
+  display: none;
+}
+</style>
+
+<script>
+function startExperience() {
+  document.getElementById("intro-screen").style.display = "none";
+
+  const player = document.getElementById("darkhaast-player");
+
+  // Replace 0 with the timestamp (in seconds)
+  // where "Ke Darakhast Hai Ye" begins.
+  player.src =
+    "https://www.youtube.com/embed/dIVpJEKYNq4?start=0&autoplay=1&controls=1&playsinline=1";
+
+  document.getElementById("music-player").style.display = "block";
+}
+</script>
+
 </html>
